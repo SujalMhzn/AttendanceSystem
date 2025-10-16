@@ -1,0 +1,78 @@
+@AttendanceSystem_HostAddress = https://localhost:7153
+
+GET {{AttendanceSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{AttendanceSystem_HostAddress}}/api/attendace
+
+###
+
+@EmployeeId=0
+POST {{AttendanceSystem_HostAddress}}/api/attendace/checkin/{{EmployeeId}}
+
+###
+
+@id=0
+PUT {{AttendanceSystem_HostAddress}}/api/attendace/checkout/{{id}}
+
+###
+
+DELETE {{AttendanceSystem_HostAddress}}/api/attendace/{{id}}
+
+###
+
+GET {{AttendanceSystem_HostAddress}}/api/attendace/{{id}}
+
+###
+
+DELETE {{AttendanceSystem_HostAddress}}/api/employee
+
+###
+
+GET {{AttendanceSystem_HostAddress}}/api/employee
+
+###
+
+HEAD {{AttendanceSystem_HostAddress}}/api/employee
+
+###
+
+OPTIONS {{AttendanceSystem_HostAddress}}/api/employee
+
+###
+
+PATCH {{AttendanceSystem_HostAddress}}/api/employee
+
+###
+
+POST {{AttendanceSystem_HostAddress}}/api/employee
+Content-Type: application/json
+
+{
+  //Employee
+}
+
+###
+
+PUT {{AttendanceSystem_HostAddress}}/api/employee
+
+###
+
+GET {{AttendanceSystem_HostAddress}}/api/employee/{{id}}
+
+###
+
+PUT {{AttendanceSystem_HostAddress}}/api/employee/{{id}}
+Content-Type: application/json
+
+{
+  //Employee
+}
+
+###
+
+GET {{AttendanceSystem_HostAddress}}/weatherforecast
+
+###
